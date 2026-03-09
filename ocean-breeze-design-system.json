@@ -1,0 +1,31 @@
+{
+  "designSystemName": "Ocean Breeze (潮風の調べ)",
+  "description": "爽やかな海風を感じる、清潔感と透明感のあるデザインシステム。市民活動「PCはまかぜ」の公式テーマとして採用。",
+  "tokens": {
+    "colors": {
+      "background": "#f0f9ff",
+      "foreground": "#0c4a6e",
+      "primary": "#0ea5e9",
+      "accent": "#38bdf8",
+      "cardBackground": "rgba(255, 255, 255, 0.8)",
+      "border": "#bae6fd"
+    },
+    "typography": {
+      "sans": "Inter, ui-sans-serif, system-ui, sans-serif",
+      "serif": "Playfair Display, Cormorant Garamond, serif",
+      "mono": "JetBrains Mono, ui-monospace, SFMono-Regular, monospace"
+    },
+    "layout": {
+      "borderRadius": "1.5rem",
+      "shadow": "0 4px 6px -1px rgb(0 0 0 / 0.1)"
+    }
+  },
+  "usage": {
+    "mood": "爽やか、清潔、信頼、開放的",
+    "target": "地域住民、シニア層、初心者",
+    "components": {
+      "calendar": "丸みを帯びた角と、透明感のある背景を使用",
+      "buttons": "鮮やかなプライマリカラー（#0ea5e9）を背景に、白文字で視認性を確保"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", "Cormorant Garamond", serif;
+}
+
+@layer base {
+  :root {
+    --bg: #f8fafc;
+    --fg: #0f172a;
+    --primary: #3b82f6;
+    --accent: #f59e0b;
+    --card-bg: #ffffff;
+    --border: #e2e8f0;
+    --radius: 0.75rem;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  }
+
+  /* Theme 1: Ocean Breeze (Clean & Airy) */
+  [data-theme='ocean-breeze'] {
+    --bg: #f0f9ff;
+    --fg: #0c4a6e;
+    --primary: #0ea5e9;
+    --accent: #38bdf8;
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --border: #bae6fd;
+    --radius: 1.5rem;
+  }
+
+  /* Theme 2: Tech Civic (Technical Dashboard) */
+  [data-theme='tech-civic'] {
+    --bg: #e4e3e0;
+    --fg: #141414;
+    --primary: #141414;
+    --accent: #525252;
+    --card-bg: #ffffff;
+    --border: #141414;
+    --radius: 0px;
+    --font-sans: var(--font-mono);
+  }
+
+  /* Theme 3: Editorial Hamakaze (Magazine Style) */
+  [data-theme='editorial'] {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --primary: #000000;
+    --accent: #ff4e00;
+    --card-bg: #f5f5f5;
+    --border: #dddddd;
+    --radius: 0.25rem;
+    --font-sans: var(--font-serif);
+  }
+
+  /* Theme 4: Retro PC (Hardware/Synth) */
+  [data-theme='retro-pc'] {
+    --bg: #151619;
+    --fg: #ffffff;
+    --primary: #00ff00;
+    --accent: #ff00ff;
+    --card-bg: #1f2128;
+    --border: #333333;
+    --radius: 0.5rem;
+    --font-sans: var(--font-mono);
+  }
+
+  /* Theme 5: Sunset Luxury (Dark Luxury) */
+  [data-theme='sunset-luxury'] {
+    --bg: #050505;
+    --fg: #f5f5f5;
+    --primary: #f27d26;
+    --accent: #8b5cf6;
+    --card-bg: rgba(20, 20, 20, 0.9);
+    --border: rgba(255, 255, 255, 0.1);
+    --radius: 2rem;
+  }
+
+  /* Theme 6: Brutalist Wave (Creative/Bold) */
+  [data-theme='brutalist'] {
+    --bg: #ffffff;
+    --fg: #000000;
+    --primary: #00ff00;
+    --accent: #ffff00;
+    --card-bg: #ffffff;
+    --border: #000000;
+    --radius: 0px;
+    --shadow: 8px 8px 0px #000000;
+  }
+
+  /* Theme 7: Warm Community (Organic/Cultural) */
+  [data-theme='warm-community'] {
+    --bg: #f5f5f0;
+    --fg: #2d2d2a;
+    --primary: #5a5a40;
+    --accent: #d4a373;
+    --card-bg: #ffffff;
+    --border: #e5e5e0;
+    --radius: 2rem;
+    --font-sans: var(--font-serif);
+  }
+
+  /* Theme 8: Misty Shore (Atmospheric/Immersive) */
+  [data-theme='misty-shore'] {
+    --bg: #0a0502;
+    --fg: #ffffff;
+    --primary: #ff4e00;
+    --accent: #3a1510;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.1);
+    --radius: 2rem;
+  }
+
+  /* Theme 9: Minimal Utility (Clean/Functional) */
+  [data-theme='minimal-utility'] {
+    --bg: #f5f5f5;
+    --fg: #1a1a1a;
+    --primary: #4a4a4a;
+    --accent: #9e9e9e;
+    --card-bg: #ffffff;
+    --border: #e5e5e5;
+    --radius: 1.5rem;
+  }
+
+  /* Theme 10: Typographic Shore (Oversized Typo) */
+  [data-theme='typographic'] {
+    --bg: #f0f0f0;
+    --fg: #000000;
+    --primary: #000000;
+    --accent: #ff0000;
+    --card-bg: #ffffff;
+    --border: #000000;
+    --radius: 0px;
+  }
+}
+
+@utility theme-bg { background-color: var(--bg); }
+@utility theme-fg { color: var(--fg); }
+@utility theme-primary { color: var(--primary); }
+@utility theme-accent { color: var(--accent); }
+@utility theme-card { background-color: var(--card-bg); }
+@utility theme-border { border-color: var(--border); }
+@utility theme-radius { border-radius: var(--radius); }
+@utility theme-shadow { box-shadow: var(--shadow); }
+
+body {
+  @apply theme-bg theme-fg font-sans transition-colors duration-300;
+}
