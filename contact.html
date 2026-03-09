@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | PCまかぜ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header>
+    <h1>🖥️ PCまかぜ</h1>
+    <p>高齢者向けパソコンボランティア</p>
+  </header>
+
+  <!-- ナビゲーション -->
+  <nav>
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="about.html">PCまかぜについて</a></li>
+      <li><a href="services.html">サービス内容</a></li>
+      <li><a href="volunteer.html">ボランティア募集</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+
+  <!-- メインコンテンツ -->
+  <div class="container">
+    <section id="contact">
+      <h2>お問い合わせ</h2>
+      <p>
+        ご質問、講座へのお申し込み、ボランティア応募など、<br>
+        何かご不明な点やご要望がございましたら、<br>
+        お気軽にお問い合わせください。<br>
+        スタッフが丁寧にご対応いたします。
+      </p>
+
+      <!-- 連絡先情報 -->
+      <h3>📞 直接のお問い合わせ</h3>
+      <div class="access-info">
+        <p><strong>📱 電話：</strong> 03-XXXX-XXXX</p>
+        <p><strong>📧 メール：</strong> info@pcmakazee.jp</p>
+        <p><strong>🕒 受付時間：</strong> 月～金 10:00-18:00（祝日除く）</p>
+      </div>
+
+      <!-- 会場情報 -->
+      <h3>🏢 会場情報</h3>
+      <table>
+        <tr>
+          <th>会場</th>
+          <th>所在地</th>
+          <th>営業時間</th>
+          <th>電話</th>
+        </tr>
+        <tr>
+          <td>本部会場</td>
+          <td>東京都渋谷区×××××</td>
+          <td>月～金 10:00-18:00</td>
+          <td>03-XXXX-XXXX</td>
+        </tr>
+        <tr>
+          <td>新宿サテライト</td>
+          <td>東京都新宿区×××××</td>
+          <td>火・木 14:00-17:00</td>
+          <td>03-XXXX-XXXX</td>
+        </tr>
+        <tr>
+          <td>品川センター</td>
+          <td>東京都品川区×××××</td>
+          <td>水・土 13:00-17:00</td>
+          <td>03-XXXX-XXXX</td>
+        </tr>
+      </table>
+
+      <!-- お問い合わせフォーム -->
+      <h3>📝 お問い合わせフォーム</h3>
+      <p>
+        下記のフォームにご記入いただき、「送信」ボタンをクリックしてください。<br>
+        通常2営業日以内に返信させていただきます。
+      </p>
+
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">お名前 <span style="color: red;">※必須</span></label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">メールアドレス <span style="color: red;">※必須</span></label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">電話番号</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+
+        <div class="form-group">
+          <label for="category">お問い合わせ種別</label>
+          <select id="category" name="category">
+            <option value="">選択してください</option>
+            <option value="service">講座・サービスについて</option>
+            <option value="volunteer">ボランティア応募</option>
+            <option value="consultation">個別相談</option>
+            <option value="other">その他</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">お問い合わせ内容 <span style="color: red;">※必須</span></label>
+          <textarea id="message" name="message" required placeholder="ご質問やご要望をお書きください"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>
+            <input type="checkbox" name="privacy" required>
+            <span><a href="privacy.html" target="_blank">プライバシーポリシー</a>に同意します</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center; font-size: 20px;">
+          📧 送信する
+        </button>
+      </form>
+
+      <div class="info-box" style="margin-top: 30px;">
+        <h4>⏳ お返事までの目安</h4>
+        <p>
+          ご送信いただいたメールは、通常2営業日以内にお返事いたします。<br>
+          お急ぎの場合は、お電話でのお問い合わせをお勧めします。
+        </p>
+      </div>
+
+      <!-- よくある質問 -->
+      <h3>❓ よくある質問</h3>
+
+      <div class="info-box">
+        <h4>Q. 講座に参加するには？</h4>
+        <p>
+          A. このページのお問い合わせフォームから「講座参加希望」とお知らせいただくか、<br>
+          お電話でお申し込みください。<br>
+          スタッフより詳しいご説明と申し込み方法をご案内いたします。
+        </p>
+      </div>
+
+      <div class="info-box">
+        <h4>Q. オンラインサポートは受けられますか？</h4>
+        <p>
+          A. はい、オンラインサポートもご用意しております。<br>
+          お問い合わせの際に「オンラインサポート希望」とお知らせください。
+        </p>
+      </div>
+
+      <div class="info-box">
+        <h4>Q. 初回の相談は無料ですか？</h4>
+        <p>
+          A. はい、初回の相談は完全無料です。<br>
+          お気軽にお問い合わせください。
+        </p>
+      </div>
+
+      <div class="info-box">
+        <h4>Q. グループでの参加は可能ですか？</h4>
+        <p>
+          A. はい、可能です。<br>
+          複数人でのご参加をご希望の場合は、<br>
+          お問い合わせの際にお知らせください。<br>
+          特別な対応をさせていただく場合もあります。
+        </p>
+      </div>
+
+      <!-- SNS -->
+      <h3>📱 SNSでも情報発信しています</h3>
+      <p>
+        PCまかぜではFacebookで最新情報を発信しています。<br>
+        フォロー・いいね！をお待ちしています。
+      </p>
+      <div style="text-align: center; margin: 20px 0;">
+        <a href="https://www.facebook.com/" target="_blank" class="btn">
+          👍 Facebookでフォロー
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- フッター -->
+  <footer>
+    <p>&copy; 2026 PCまかぜ All Rights Reserved.</p>
+    <p>
+      <a href="privacy.html">プライバシーポリシー</a> |
+      <a href="contact.html">お問い合わせ</a>
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
